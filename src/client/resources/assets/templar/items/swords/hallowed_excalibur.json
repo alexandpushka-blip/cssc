@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "templar:item/sword/netherite_sword/true_excalibur"
+      },
+      {
+        "type": "minecraft:empty"
+      }
+    ]
+  }
+}

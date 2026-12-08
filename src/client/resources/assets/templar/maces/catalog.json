@@ -1,0 +1,650 @@
+[
+  {
+    "name": "Amber Action",
+    "model": "amber_action",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Amethyst Adventure",
+    "model": "amethyst_adventure",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Ancient Mace",
+    "model": "ancient_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Ban Hammer",
+    "model": "ban_hammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Bat from the Nether",
+    "model": "bat_from_the_nether",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Beenest Hamaxe",
+    "model": "beenest_hamaxe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Blastbreaker Mace",
+    "model": "blastbreaker_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Bogged Judgement",
+    "model": "bogged_judgement",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Bone Cudgel",
+    "model": "bone_cudgel",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Boneclub",
+    "model": "boneclub",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Bonehead Hammer",
+    "model": "bonehead_hammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Boom Town Stick",
+    "model": "boom_town_stick",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Candy Mace",
+    "model": "candy_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Cartoon Hammer",
+    "model": "cartoon_hammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Combat Mace",
+    "model": "combat_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Comet on a Stick",
+    "model": "comet_on_a_stick",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Dev Hammer",
+    "model": "dev_hammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Diamond Dare",
+    "model": "diamond_dare",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Dragonheart Mace",
+    "model": "dragonheart_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Echo Endeavour",
+    "model": "echo_endeavour",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Emerald Escapade",
+    "model": "emerald_escapade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Ender Dragon Mace",
+    "model": "ender_dragon_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Fantasy Mace",
+    "model": "fantasy_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Fred's Hammer",
+    "model": "fred_s_hammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Fred's Mace",
+    "model": "fred_s_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Frying Pan",
+    "model": "frying_pan",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Glass Mace",
+    "model": "glass_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Haemorrhaxe",
+    "model": "haemorrhaxe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Hammer",
+    "model": "hammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Hammer of Gravity",
+    "model": "hammer_of_gravity",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Hammer of Justice",
+    "model": "hammer_of_justice",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Hammush",
+    "model": "hammush",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Hatsune's Mic-u",
+    "model": "hatsune_s_mic_u",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Hellenic Mace",
+    "model": "hellenic_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Highland Mace",
+    "model": "highland_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Hit of the Cauldron",
+    "model": "hit_of_the_cauldron",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Icon of the Source Dragon of Strength",
+    "model": "icon_of_the_source_dragon_of_strength",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Jack o'Mace",
+    "model": "jack_o_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Jake The Mace",
+    "model": "jake_the_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "jeb_",
+    "model": "jeb",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Journey Mace",
+    "model": "journey_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Lava Warrior Hamaxe",
+    "model": "lava_warrior_hamaxe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Leek",
+    "model": "leek",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Lip's Stick",
+    "model": "lip_s_stick",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Mace of Legends",
+    "model": "mace_of_legends",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Magic Brush",
+    "model": "magic_brush",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Magical Mallet",
+    "model": "magical_mallet",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Market Gardener",
+    "model": "market_gardener",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Meat Grinder",
+    "model": "meat_grinder",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Mechanical Bone Cudgel",
+    "model": "mechanical_bone_cudgel",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Mjolnir",
+    "model": "mjolnir",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Morning Star",
+    "model": "morning_star",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Ninja Hammer",
+    "model": "ninja_hammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "No Guns Allowed",
+    "model": "no_guns_allowed",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Nutcracker",
+    "model": "nutcracker",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Orcish Mace",
+    "model": "orcish_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Peek a Boop",
+    "model": "peek_a_boop",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Plunger",
+    "model": "plunger",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Portal Buster Mace",
+    "model": "portal_buster_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Portal Staff",
+    "model": "portal_staff",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Prelate's Inferno Crozier",
+    "model": "prelate_s_inferno_crozier",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Prismarine Parting",
+    "model": "prismarine_parting",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Purse",
+    "model": "purse",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Pwnhammer",
+    "model": "pwnhammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Quartz Quest",
+    "model": "quartz_quest",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Ringed Finger",
+    "model": "ringed_finger",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Rolling Pin",
+    "model": "rolling_pin",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Romeo's Hammer",
+    "model": "romeo_s_hammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Romeo's Mace",
+    "model": "romeo_s_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Royal Mace",
+    "model": "royal_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Ruby Rendezvous",
+    "model": "ruby_rendezvous",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Sextuple D Hammer",
+    "model": "sextuple_d_hammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Slapperaxe",
+    "model": "slapperaxe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Smash Hammer",
+    "model": "smash_hammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Space Hamaxe",
+    "model": "space_hamaxe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Spooky Gourdian Hammer",
+    "model": "spooky_gourdian_hammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Sulfurizer",
+    "model": "sulfurizer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Super Cute Mace",
+    "model": "super_cute_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Swatter",
+    "model": "swatter",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "The Breaker",
+    "model": "the_breaker",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "The First Frying Pan",
+    "model": "the_first_frying_pan",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Toy Hammer",
+    "model": "toy_hammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Triple D Hammer",
+    "model": "triple_d_hammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Tropical Slapperaxe",
+    "model": "tropical_slapperaxe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Trumpet",
+    "model": "trumpet",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Void Voyage",
+    "model": "void_voyage",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Vortex Hamaxe",
+    "model": "vortex_hamaxe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Walloper",
+    "model": "walloper",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Xara's Hammer",
+    "model": "xara_s_hammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Xara's Mace",
+    "model": "xara_s_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Fred's Hammer",
+    "model": "fred_hammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Fred's Mace",
+    "model": "fred_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Hatsune's Mic-u",
+    "model": "hatsune_micu",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Lip's Stick",
+    "model": "lip_stick",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Prelate's Inferno Crozier",
+    "model": "prelate_inferno_crozier",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Romeo's Hammer",
+    "model": "romeo_hammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Romeo's Mace",
+    "model": "romeo_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Sextuple D Hammer",
+    "model": "sextuple_d_hammer_flaming",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Xara's Hammer",
+    "model": "xara_hammer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Xara's Mace",
+    "model": "xara_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Black Iron Clobberer",
+    "model": "black_iron_clobberer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Hearthflame",
+    "model": "hearthflame",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Iron Mace",
+    "model": "iron_mace",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Mjolnier",
+    "model": "mjolnier",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Treacherous Bludgeon",
+    "model": "treacherous_bludgeon",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Wooden Bludgeon",
+    "model": "wooden_bludgeon",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Wooden Tonfa",
+    "model": "wooden_tonfa",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Wooden Tonfa Blocking",
+    "model": "wooden_tonfa_blocking",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  }
+]

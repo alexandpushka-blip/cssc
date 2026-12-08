@@ -1,0 +1,157 @@
+{
+  "format_version": "1.21.6",
+  "credit": "Consider supporting Barely Default to help keep the pack going - http://youtube.com/@MushirMickeyJoe/join",
+  "parent": "templar:item/sword/netherite_sword/squared/katana",
+  "textures": {
+    "particle": "templar:item/sword/netherite_sword/squared/katana"
+  },
+  "elements": [
+    {
+      "from": [
+        7,
+        -2,
+        7
+      ],
+      "to": [
+        9,
+        7,
+        9
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7,
+          0,
+          7
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            6,
+            1,
+            10.5
+          ],
+          "texture": "#particle"
+        },
+        "east": {
+          "uv": [
+            1,
+            6,
+            2,
+            10.5
+          ],
+          "texture": "#particle"
+        },
+        "south": {
+          "uv": [
+            0,
+            6,
+            1,
+            10.5
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            2,
+            6,
+            1,
+            10.5
+          ],
+          "texture": "#particle"
+        },
+        "down": {
+          "uv": [
+            0,
+            5,
+            1,
+            6
+          ],
+          "texture": "#particle"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        7,
+        6
+      ],
+      "to": [
+        9.5,
+        8,
+        10
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7.5,
+          10,
+          6.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            10,
+            3.5,
+            10.5
+          ],
+          "texture": "#particle"
+        },
+        "east": {
+          "uv": [
+            2,
+            8.5,
+            2.5,
+            10.5
+          ],
+          "rotation": 270,
+          "texture": "#particle"
+        },
+        "south": {
+          "uv": [
+            3.5,
+            8.5,
+            2,
+            9
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            3,
+            10.5,
+            3.5,
+            8.5
+          ],
+          "rotation": 270,
+          "texture": "#particle"
+        },
+        "up": {
+          "uv": [
+            3.5,
+            10.5,
+            2,
+            8.5
+          ],
+          "texture": "#particle"
+        },
+        "down": {
+          "uv": [
+            3.5,
+            8.5,
+            2,
+            10.5
+          ],
+          "texture": "#particle"
+        }
+      }
+    }
+  ]
+}

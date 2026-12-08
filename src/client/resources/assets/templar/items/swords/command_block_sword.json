@@ -1,0 +1,15 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "templar:item/sword/netherite_sword/command_block_sword"
+      },
+      {
+        "type": "minecraft:model",
+        "model": "templar:item/sword/netherite_sword/command_block_sword_lights"
+      }
+    ]
+  }
+}

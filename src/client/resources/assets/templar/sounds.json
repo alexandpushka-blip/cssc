@@ -1,0 +1,32 @@
+{
+  "module_enable": {
+    "sounds": [
+      "templar:module_enable"
+    ]
+  },
+  "module_disable": {
+    "sounds": [
+      "templar:module_disable"
+    ]
+  },
+  "module_enable1": {
+    "sounds": [
+      "templar:module_enable1"
+    ]
+  },
+  "module_disable1": {
+    "sounds": [
+      "templar:module_disable1"
+    ]
+  },
+  "module_enable2": {
+    "sounds": [
+      "templar:module_enable2"
+    ]
+  },
+  "module_disable2": {
+    "sounds": [
+      "templar:module_disable2"
+    ]
+  }
+}

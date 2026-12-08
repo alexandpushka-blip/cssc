@@ -1,0 +1,554 @@
+[
+ {
+  "resourceIndex": 0,
+  "name": "Comet Cape",
+  "type": "cape",
+  "slot": "cape",
+  "addedDate": "2026-12-03",
+  "popularity": 100
+ },
+ {
+  "resourceIndex": 1,
+  "name": "Classic Cape",
+  "type": "cape",
+  "slot": "cape",
+  "addedDate": "2026-12-03",
+  "popularity": 75
+ },
+ {
+  "resourceIndex": 2,
+  "name": "Dark Cape",
+  "type": "cape",
+  "slot": "cape",
+  "addedDate": "2026-12-03",
+  "popularity": 75
+ },
+ {
+  "resourceIndex": 3,
+  "name": "Akvi4 Cape II",
+  "type": "cape",
+  "slot": "cape",
+  "addedDate": "2026-12-03",
+  "popularity": 55
+ },
+ {
+  "resourceIndex": 4,
+  "name": "Bro9i Cape III",
+  "type": "cape",
+  "slot": "cape",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 5,
+  "name": "Bro9i Cape II",
+  "type": "cape",
+  "slot": "cape",
+  "addedDate": "2026-12-03",
+  "popularity": 55
+ },
+ {
+  "resourceIndex": 6,
+  "name": "Fluger Cape II",
+  "type": "cape",
+  "slot": "cape",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 7,
+  "name": "Fluger Cape III",
+  "type": "cape",
+  "slot": "cape",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 8,
+  "name": "Fluger Cape V",
+  "type": "cape",
+  "slot": "cape",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 9,
+  "name": "Bro9i Cape",
+  "type": "cape",
+  "slot": "cape",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 10,
+  "name": "Akvi4 Cape",
+  "type": "cape",
+  "slot": "cape",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 11,
+  "name": "Diamond Sword Cape",
+  "type": "cape",
+  "slot": "cape",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 12,
+  "name": "Glitch Cape",
+  "type": "cape",
+  "slot": "cape",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 13,
+  "name": "Sweatgod Cape",
+  "type": "cape",
+  "slot": "cape",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 14,
+  "name": "Comet Wings",
+  "type": "wings",
+  "slot": "wings",
+  "addedDate": "2026-12-03",
+  "popularity": 100
+ },
+ {
+  "resourceIndex": 15,
+  "name": "Dark Wings",
+  "type": "wings",
+  "slot": "wings",
+  "addedDate": "2026-12-03",
+  "popularity": 75
+ },
+ {
+  "resourceIndex": 16,
+  "name": "Ghoul Wings",
+  "type": "wings",
+  "slot": "wings",
+  "addedDate": "2026-12-03",
+  "popularity": 55
+ },
+ {
+  "resourceIndex": 17,
+  "name": "Rocker Wings",
+  "type": "wings",
+  "slot": "wings",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 18,
+  "name": "Wota Wings",
+  "type": "wings",
+  "slot": "wings",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 19,
+  "name": "Fluger Wings",
+  "type": "wings",
+  "slot": "wings",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 20,
+  "name": "Trident Wings",
+  "type": "wings",
+  "slot": "wings",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 21,
+  "name": "Easter Wings",
+  "type": "wings",
+  "slot": "wings",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 22,
+  "name": "Angel Wings",
+  "type": "wings",
+  "slot": "wings",
+  "addedDate": "2026-12-03",
+  "popularity": 100
+ },
+ {
+  "resourceIndex": 23,
+  "name": "Baby Dragon Wings",
+  "type": "wings",
+  "slot": "wings",
+  "addedDate": "2026-12-03",
+  "popularity": 75
+ },
+ {
+  "resourceIndex": 24,
+  "name": "Blue Dragon Wings",
+  "type": "wings",
+  "slot": "wings",
+  "addedDate": "2026-12-03",
+  "popularity": 55
+ },
+ {
+  "resourceIndex": 25,
+  "name": "Spider Wings",
+  "type": "wings",
+  "slot": "wings",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 26,
+  "name": "Vulcano Wings",
+  "type": "wings",
+  "slot": "wings",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 27,
+  "name": "Katana Back",
+  "type": "bodywear",
+  "slot": "bodywear",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 28,
+  "name": "Frog Backpack",
+  "type": "bodywear",
+  "slot": "bodywear",
+  "addedDate": "2026-12-03",
+  "popularity": 75
+ },
+ {
+  "resourceIndex": 29,
+  "name": "Red Backpack",
+  "type": "bodywear",
+  "slot": "bodywear",
+  "addedDate": "2026-12-03",
+  "popularity": 55
+ },
+ {
+  "resourceIndex": 30,
+  "name": "Tactical Backpack",
+  "type": "bodywear",
+  "slot": "bodywear",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 31,
+  "name": "Camouflage Backpack",
+  "type": "bodywear",
+  "slot": "bodywear",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 32,
+  "name": "Graphite Backpack",
+  "type": "bodywear",
+  "slot": "bodywear",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 33,
+  "name": "Sport Backpack",
+  "type": "bodywear",
+  "slot": "bodywear",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 34,
+  "name": "Assault Backpack",
+  "type": "bodywear",
+  "slot": "bodywear",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 35,
+  "name": "Black and Gold Backpack",
+  "type": "bodywear",
+  "slot": "bodywear",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 36,
+  "name": "Tech Backpack",
+  "type": "bodywear",
+  "slot": "bodywear",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 37,
+  "name": "Leather Backpack",
+  "type": "bodywear",
+  "slot": "bodywear",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 38,
+  "name": "Green Pet",
+  "type": "pet",
+  "slot": "pet",
+  "addedDate": "2026-12-03",
+  "popularity": 75
+ },
+ {
+  "resourceIndex": 39,
+  "name": "White Pet",
+  "type": "pet",
+  "slot": "pet",
+  "addedDate": "2026-12-03",
+  "popularity": 55
+ },
+ {
+  "resourceIndex": 40,
+  "name": "Dark Pet",
+  "type": "pet",
+  "slot": "pet",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 41,
+  "name": "Golden Pet",
+  "type": "pet",
+  "slot": "pet",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 42,
+  "name": "Cake Pet",
+  "type": "pet",
+  "slot": "pet",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 43,
+  "name": "Bee Pet",
+  "type": "pet",
+  "slot": "pet",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 44,
+  "name": "Akvi4 Pet",
+  "type": "pet",
+  "slot": "pet",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 45,
+  "name": "Fluger Pet",
+  "type": "pet",
+  "slot": "pet",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 46,
+  "name": "Diamond Pet",
+  "type": "pet",
+  "slot": "pet",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 47,
+  "name": "Radish Pet",
+  "type": "pet",
+  "slot": "pet",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 48,
+  "name": "Demon Pet",
+  "type": "pet",
+  "slot": "pet",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 49,
+  "name": "Angel Pet",
+  "type": "pet",
+  "slot": "pet",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 50,
+  "name": "Dark Hat",
+  "type": "hat",
+  "slot": "hat",
+  "addedDate": "2026-12-03",
+  "popularity": 100
+ },
+ {
+  "resourceIndex": 51,
+  "name": "Halo",
+  "type": "hat",
+  "slot": "hat",
+  "addedDate": "2026-12-03",
+  "popularity": 55
+ },
+ {
+  "resourceIndex": 52,
+  "name": "Leaf Hat",
+  "type": "hat",
+  "slot": "hat",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 53,
+  "name": "Comet Frog Hat",
+  "type": "hat",
+  "slot": "hat",
+  "addedDate": "2026-12-03",
+  "popularity": 100
+ },
+ {
+  "resourceIndex": 54,
+  "name": "Bro9i Mask",
+  "type": "mask",
+  "slot": "mask",
+  "addedDate": "2026-12-03",
+  "popularity": 75
+ },
+ {
+  "resourceIndex": 55,
+  "name": "Penguin Hat",
+  "type": "animal",
+  "slot": "hat",
+  "addedDate": "2026-12-03",
+  "popularity": 100
+ },
+ {
+  "resourceIndex": 56,
+  "name": "Fluger Hat",
+  "type": "hat",
+  "slot": "hat",
+  "addedDate": "2026-12-03",
+  "popularity": 55
+ },
+ {
+  "resourceIndex": 57,
+  "name": "Bear Hat",
+  "type": "animal",
+  "slot": "hat",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 58,
+  "name": "Armadillo Hat",
+  "type": "animal",
+  "slot": "hat",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 59,
+  "name": "Camel Hat",
+  "type": "animal",
+  "slot": "hat",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 60,
+  "name": "Chicken Hat",
+  "type": "animal",
+  "slot": "hat",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 61,
+  "name": "Frog Hat",
+  "type": "animal",
+  "slot": "hat",
+  "addedDate": "2026-12-03",
+  "popularity": 75
+ },
+ {
+  "resourceIndex": 62,
+  "name": "Sheep Hat",
+  "type": "animal",
+  "slot": "hat",
+  "addedDate": "2026-12-03",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 63,
+  "name": "Goyard Crossbody",
+  "type": "bag",
+  "slot": "bag",
+  "addedDate": "2026-12-03",
+  "popularity": 55
+ },
+ {
+  "resourceIndex": 64,
+  "name": "Black Cat Ears",
+  "type": "hat",
+  "slot": "hat",
+  "addedDate": "2026-12-04",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 65,
+  "name": "Cream Cat Ears",
+  "type": "hat",
+  "slot": "hat",
+  "addedDate": "2026-12-04",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 66,
+  "name": "Orange Cat Ears",
+  "type": "hat",
+  "slot": "hat",
+  "addedDate": "2026-12-04",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 67,
+  "name": "Pink Cat Ears",
+  "type": "hat",
+  "slot": "hat",
+  "addedDate": "2026-12-04",
+  "popularity": 25
+ },
+ {
+  "resourceIndex": 68,
+  "name": "White Cat Ears",
+  "type": "hat",
+  "slot": "hat",
+  "addedDate": "2026-12-04",
+  "popularity": 25
+ }
+]

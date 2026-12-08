@@ -1,0 +1,34 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "templar:item/sword/netherite_sword/claidheamh_mor"
+      },
+      {
+        "type": "minecraft:select",
+        "property": "minecraft:local_time",
+        "pattern": "MM-dd",
+        "cases": [
+          {
+            "when": [
+              "12-23",
+              "12-24",
+              "12-25",
+              "12-26",
+              "12-27"
+            ],
+            "model": {
+              "type": "minecraft:model",
+              "model": "templar:item/sword/netherite_sword/claidheamh_mor_festive"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:empty"
+        }
+      }
+    ]
+  }
+}

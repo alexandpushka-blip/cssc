@@ -1,0 +1,27 @@
+{
+  "credit": "Consider supporting Barely Default to help keep the pack going - http://youtube.com/@MushirMickeyJoe/join",
+  "parent": "templar:item/sword/netherite_sword/nail_old",
+  "textures": {
+    "layer0": "templar:item/sword/netherite_sword/nail_pure"
+  },
+  "gui_light": "front",
+  "display": {
+    "gui": {
+      "rotation": [
+        0,
+        -25.5,
+        -1
+      ],
+      "translation": [
+        -0.15,
+        -0.25,
+        0
+      ],
+      "scale": [
+        1.44,
+        1.44,
+        0.72
+      ]
+    }
+  }
+}

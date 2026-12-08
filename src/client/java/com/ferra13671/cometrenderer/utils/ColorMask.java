@@ -1,0 +1,8 @@
+package com.ferra13671.cometrenderer.utils;
+
+import org.apiguardian.api.API;
+import org.apiguardian.api.API.Status;
+
+@API(status = Status.EXPERIMENTAL, since = "2.9")
+public record ColorMask(boolean red, boolean green, boolean blue, boolean alpha) {
+}

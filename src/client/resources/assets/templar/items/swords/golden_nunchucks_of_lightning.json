@@ -1,0 +1,49 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:select",
+        "property": "minecraft:display_context",
+        "cases": [
+          {
+            "when": "on_shelf",
+            "model": {
+              "type": "minecraft:model",
+              "model": "templar:item/sword/netherite_sword/golden_nunchucks_of_lightning_handle_other"
+            }
+          },
+          {
+            "when": [
+              "thirdperson_lefthand",
+              "thirdperson_righthand",
+              "firstperson_lefthand",
+              "firstperson_righthand"
+            ],
+            "model": {
+              "type": "minecraft:model",
+              "model": "templar:item/sword/netherite_sword/golden_nunchucks_of_lightning"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "templar:item/sword/netherite_sword/golden_nunchucks_of_lightning_handle_other"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "templar:item/sword/netherite_sword/golden_nunchucks_of_lightning_electricity"
+            }
+          ]
+        }
+      },
+      {
+        "type": "minecraft:model",
+        "model": "templar:item/sword/netherite_sword/golden_nunchucks_of_lightning_handle"
+      }
+    ]
+  }
+}

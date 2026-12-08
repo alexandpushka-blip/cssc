@@ -1,0 +1,9 @@
+{
+  "credit": "Consider supporting Barely Default to help keep the pack going - http://youtube.com/@MushirMickeyJoe/join",
+  "parent": "templar:item/bow/bow/omega_arm_buster_pulling_0",
+  "textures": {
+    "2": "templar:item/bow/bow/arm_buster_flame_siphon",
+    "3": "templar:item/bow/bow/arm_buster_flame_arrow_charging",
+    "particle": "templar:item/bow/bow/omega_arm_buster_flame"
+  }
+}

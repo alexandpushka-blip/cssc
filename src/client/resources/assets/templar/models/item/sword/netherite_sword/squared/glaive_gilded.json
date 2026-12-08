@@ -1,0 +1,353 @@
+{
+  "format_version": "1.21.6",
+  "credit": "Consider supporting Barely Default to help keep the pack going - http://youtube.com/@MushirMickeyJoe/join",
+  "parent": "templar:item/sword/netherite_sword/squared/glaive",
+  "textures": {
+    "particle": "templar:item/sword/netherite_sword/squared/glaive"
+  },
+  "elements": [
+    {
+      "from": [
+        7,
+        -12,
+        7
+      ],
+      "to": [
+        9,
+        11,
+        9
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7,
+          -16,
+          7
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            3.5,
+            11.5,
+            4.5
+          ],
+          "rotation": 90,
+          "texture": "#particle"
+        },
+        "east": {
+          "uv": [
+            0,
+            4.5,
+            11.5,
+            5.5
+          ],
+          "rotation": 90,
+          "texture": "#particle"
+        },
+        "south": {
+          "uv": [
+            0,
+            3.5,
+            11.5,
+            4.5
+          ],
+          "rotation": 90,
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            0,
+            4.5,
+            11.5,
+            5.5
+          ],
+          "rotation": 90,
+          "texture": "#particle"
+        }
+      }
+    },
+    {
+      "from": [
+        6.85,
+        -6.15,
+        6.85
+      ],
+      "to": [
+        9.15,
+        11.15,
+        9.15
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7,
+          -16,
+          7
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            5.5,
+            16,
+            6.5
+          ],
+          "rotation": 90,
+          "texture": "#particle"
+        },
+        "east": {
+          "uv": [
+            7.5,
+            2,
+            16,
+            3
+          ],
+          "rotation": 90,
+          "texture": "#particle"
+        },
+        "south": {
+          "uv": [
+            7.5,
+            5.5,
+            16,
+            6.5
+          ],
+          "rotation": 90,
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            7.5,
+            2,
+            16,
+            3
+          ],
+          "rotation": 90,
+          "texture": "#particle"
+        }
+      }
+    },
+    {
+      "from": [
+        9.15,
+        11.15,
+        9.15
+      ],
+      "to": [
+        6.85,
+        -6.15,
+        6.85
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "x",
+        "origin": [
+          8,
+          2.5,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            6.5,
+            16,
+            5.5
+          ],
+          "rotation": 270,
+          "texture": "#particle"
+        },
+        "east": {
+          "uv": [
+            7.5,
+            3,
+            16,
+            2
+          ],
+          "rotation": 270,
+          "texture": "#particle"
+        },
+        "south": {
+          "uv": [
+            7.5,
+            6.5,
+            16,
+            5.5
+          ],
+          "rotation": 270,
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            7.5,
+            3,
+            16,
+            2
+          ],
+          "rotation": 270,
+          "texture": "#particle"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        11,
+        6.5
+      ],
+      "to": [
+        9.5,
+        14,
+        9.5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7.5,
+          14,
+          6.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            5.5,
+            1.5,
+            7
+          ],
+          "texture": "#particle"
+        },
+        "east": {
+          "uv": [
+            1.5,
+            5.5,
+            3,
+            7
+          ],
+          "texture": "#particle"
+        },
+        "south": {
+          "uv": [
+            0,
+            5.5,
+            1.5,
+            7
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            1.5,
+            5.5,
+            3,
+            7
+          ],
+          "texture": "#particle"
+        },
+        "up": {
+          "uv": [
+            6,
+            7,
+            4.5,
+            5.5
+          ],
+          "texture": "#particle"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            5.5,
+            6,
+            7
+          ],
+          "texture": "#particle"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        -15,
+        6.5
+      ],
+      "to": [
+        9.5,
+        -12,
+        9.5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7.5,
+          -12,
+          6.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            5.5,
+            1.5,
+            7
+          ],
+          "texture": "#particle"
+        },
+        "east": {
+          "uv": [
+            1.5,
+            5.5,
+            3,
+            7
+          ],
+          "texture": "#particle"
+        },
+        "south": {
+          "uv": [
+            0,
+            5.5,
+            1.5,
+            7
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            1.5,
+            5.5,
+            3,
+            7
+          ],
+          "texture": "#particle"
+        },
+        "up": {
+          "uv": [
+            4.5,
+            7,
+            3,
+            5.5
+          ],
+          "texture": "#particle"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            5.5,
+            6,
+            7
+          ],
+          "texture": "#particle"
+        }
+      }
+    }
+  ]
+}

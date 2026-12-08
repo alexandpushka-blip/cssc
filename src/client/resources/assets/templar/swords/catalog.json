@@ -1,0 +1,1648 @@
+[
+  {
+    "name": "Abominable Blade",
+    "model": "abominableblade"
+  },
+  {
+    "name": "Abominable Greatsaber",
+    "model": "abominablegreatsaber"
+  },
+  {
+    "name": "Abominable Scythe",
+    "model": "abominablescythe"
+  },
+  {
+    "name": "Abyssal Watcher",
+    "model": "abyssal_watcher",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Acid Demon",
+    "model": "aciddemon"
+  },
+  {
+    "name": "Amethyst Greatblade",
+    "model": "amethyst_greatblade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Amethyst Shuriken",
+    "model": "amethyst_shuriken"
+  },
+  {
+    "name": "Ancient Greatslab",
+    "model": "ancient_greatslab",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Ancient Royal Greatsword",
+    "model": "ancient_royal_great_sword"
+  },
+  {
+    "name": "Aquantic Sacred Blade",
+    "model": "aquantic_sacred_blade"
+  },
+  {
+    "name": "Aquantic Trident",
+    "model": "aquantictrident"
+  },
+  {
+    "name": "Aquatic Rage",
+    "model": "aquatic_rage",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Arcanethyst",
+    "model": "arcanethyst"
+  },
+  {
+    "name": "Ashura Blade",
+    "model": "ashura_blade"
+  },
+  {
+    "name": "Awakened Kasakas Fang",
+    "model": "awakened_kasakas_fang",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Awakened Kasakas Fang Offhand",
+    "model": "awakened_kasakas_fang_offhand",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Awakened Lichblade",
+    "model": "awakened_lichblade"
+  },
+  {
+    "name": "Azure Dagger",
+    "model": "azure_dagger",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Azure Greataxe",
+    "model": "azure_greataxe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Azure Greatsword",
+    "model": "azure_greatsword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Azure Sabre",
+    "model": "azure_sabre",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Azure Scythe",
+    "model": "azure_scythe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Barukas Dagger",
+    "model": "barukas_dagger",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Berserkers Cleaver",
+    "model": "berserkers_cleaver",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Berserkers Greataxe",
+    "model": "berserkers_greataxe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Black Iron Greataxe",
+    "model": "black_iron_greataxe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Black Iron Greatsword",
+    "model": "black_iron_greatsword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Blade of Chaos",
+    "model": "blade_of_chaos",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Blood Edge",
+    "model": "bloodedge"
+  },
+  {
+    "name": "Bloody Death",
+    "model": "bloodydeath"
+  },
+  {
+    "name": "Bloody Lance",
+    "model": "bloody_lance",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Bramblethorn",
+    "model": "bramblethorn"
+  },
+  {
+    "name": "Brimstone Claymore",
+    "model": "brimstone_claymore"
+  },
+  {
+    "name": "Brite Keytar",
+    "model": "brite_keytar",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Buck-Chuckets",
+    "model": "buck_chuckets",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Calamity Blade",
+    "model": "calamity_blade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Calamity Blade Thin",
+    "model": "calamity_blade_thin",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Carian Sword",
+    "model": "cariansword"
+  },
+  {
+    "name": "Chromatic Katana",
+    "model": "chromatic_katana",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Chrono Blade",
+    "model": "chrono_blade"
+  },
+  {
+    "name": "Claws",
+    "model": "claws",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Claymore",
+    "model": "claymore"
+  },
+  {
+    "name": "Combat Sword",
+    "model": "combat_sword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Corrupted Mythic Blade",
+    "model": "corruptedmythicblade"
+  },
+  {
+    "name": "Creation Splitter",
+    "model": "creationsplitter"
+  },
+  {
+    "name": "Creation Weaver",
+    "model": "creation_weaver",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Crescent Greataxe",
+    "model": "crescent_greataxe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Crescent Rose",
+    "model": "crescentrose"
+  },
+  {
+    "name": "Crimson Cleaver",
+    "model": "crimson_cleaver",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Crimson Lance",
+    "model": "crimson_lance",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Crimson Scythe",
+    "model": "crimson_scythe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Crystal Frostblade",
+    "model": "crystal_frostblade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Crystal Frostscythe",
+    "model": "crystal_frostscythe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Cyber Katana",
+    "model": "cyber_katana",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Cyber Mantis Blade",
+    "model": "cybermantisblade"
+  },
+  {
+    "name": "Cyber Sword",
+    "model": "cybersword"
+  },
+  {
+    "name": "Cybernetic Katana",
+    "model": "cybernetickatana"
+  },
+  {
+    "name": "Cybernetic Sawblade",
+    "model": "cyberneticsawblade"
+  },
+  {
+    "name": "CYKLOPPS' Sword",
+    "model": "cyklopps_sword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Dainsleif",
+    "model": "dainsleif"
+  },
+  {
+    "name": "Dark Blade",
+    "model": "dark_blade"
+  },
+  {
+    "name": "Dark Cleaver",
+    "model": "dark_cleaver"
+  },
+  {
+    "name": "Dark Repulsor",
+    "model": "dark_repulsor",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Dark Repulsor Offhand",
+    "model": "dark_repulsor_offhand",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Death Knight Spear",
+    "model": "death_knight_spear",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Death Knight Sword",
+    "model": "death_knight_sword"
+  },
+  {
+    "name": "Demigod's Unholy Blade",
+    "model": "demigodsunholyblade"
+  },
+  {
+    "name": "Demigod's Unholy Halberd",
+    "model": "demigodsunholyhalberd"
+  },
+  {
+    "name": "Demon Lord's Great Axe",
+    "model": "demonlordsgreataxe"
+  },
+  {
+    "name": "Demon Lord's Sword",
+    "model": "demonlordsword"
+  },
+  {
+    "name": "Demonic Blade",
+    "model": "demonicblade"
+  },
+  {
+    "name": "Demonic Cleaver",
+    "model": "demoniccleaver"
+  },
+  {
+    "name": "Demonic Katana",
+    "model": "demonic_katana",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Demonking Dagger",
+    "model": "demonking_dagger",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Demonking Dagger Offhand",
+    "model": "demonking_dagger_offhand",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Demonking Longsword",
+    "model": "demonking_longsword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Demonlord Greatsword",
+    "model": "demonlord_greatsword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Demons Blood Blade",
+    "model": "demons_blood_blade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Demonslayers Greatsword",
+    "model": "demonslayers_greatsword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Devil Sword Dante",
+    "model": "devil_sword_dante",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Devil Sword Dante Awakened",
+    "model": "devil_sword_dante_awakened",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Divine Axe Rhitta",
+    "model": "divineaxerhitta"
+  },
+  {
+    "name": "Divine Justice",
+    "model": "divine_justice"
+  },
+  {
+    "name": "Divine Punisher",
+    "model": "divinepunisher"
+  },
+  {
+    "name": "Divine Reaper",
+    "model": "divine_reaper"
+  },
+  {
+    "name": "Dormant Relic",
+    "model": "dormant_relic",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Dragon Slayer",
+    "model": "dragon_slayer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Dragon Slaying Blade",
+    "model": "dragonslayingblade"
+  },
+  {
+    "name": "Dragon Sword",
+    "model": "dragon_sword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Dragonblade",
+    "model": "dragonblade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Dragonbone Greatsword",
+    "model": "dragonbone_greatsword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Droid Dancer's Sword",
+    "model": "droid_dancer_s_sword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Edge of the Astral Plane",
+    "model": "edgeoftheastralplane"
+  },
+  {
+    "name": "Edgesaber",
+    "model": "edgesaber",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Ellegaard's Sword",
+    "model": "ellegaard_s_sword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Elucidator",
+    "model": "elucidator"
+  },
+  {
+    "name": "Elucidator Offhand",
+    "model": "elucidator_offhand",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Emberblade",
+    "model": "emberblade"
+  },
+  {
+    "name": "Emerald Greatcleaver",
+    "model": "emerald_greatcleaver",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Ender Dragon Blade",
+    "model": "ender_dragon_blade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Enigma",
+    "model": "enigma"
+  },
+  {
+    "name": "Epic Sword",
+    "model": "epicsword"
+  },
+  {
+    "name": "Equilibriums Edge",
+    "model": "equilibriums_edge",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Estoc",
+    "model": "estoc"
+  },
+  {
+    "name": "Ethereal Frostblade",
+    "model": "ethereal_frostblade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Excalibur",
+    "model": "excalibur"
+  },
+  {
+    "name": "Fallen God Spear",
+    "model": "fallengodspear"
+  },
+  {
+    "name": "Fallen God Sword",
+    "model": "fallengodsword"
+  },
+  {
+    "name": "Flamatic Katana",
+    "model": "flamatic_katana",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Flamberge",
+    "model": "flamberge",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Floral Longsword",
+    "model": "floral_longsword"
+  },
+  {
+    "name": "Floral Sabre",
+    "model": "floral_sabre"
+  },
+  {
+    "name": "Forest Guardian Glaive",
+    "model": "forest_guardian_glaive"
+  },
+  {
+    "name": "Frost Axe",
+    "model": "frostaxe"
+  },
+  {
+    "name": "Frost Scythe",
+    "model": "frostscythe"
+  },
+  {
+    "name": "Frostblade",
+    "model": "frostblade"
+  },
+  {
+    "name": "Frostmorne",
+    "model": "frostmorne",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Full Moon Sword",
+    "model": "dolunay_kilici",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Gilded Phoenix Greataxe",
+    "model": "gilded_phoenix_greataxe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Gloomsteel Greataxe",
+    "model": "gloomsteel_greataxe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Gloomsteel Katana",
+    "model": "gloomsteel_katana",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Gloomsteel Knife",
+    "model": "gloomsteel_knife",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Godskin Stitcher",
+    "model": "godskin_stitcher",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Golden Gauntlet",
+    "model": "golden_gauntlet",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Golden Nunchucks of Lightning",
+    "model": "golden_nunchucks_of_lightning",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Grand Claymore",
+    "model": "grand_claymore",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Grass Katana",
+    "model": "grass_katana",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Greataxe",
+    "model": "greataxe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Green Scythe",
+    "model": "greenscythe"
+  },
+  {
+    "name": "Hearthflame",
+    "model": "hearthflame"
+  },
+  {
+    "name": "Heartstealer",
+    "model": "heartstealer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Heataxe",
+    "model": "heataxe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Heatblade",
+    "model": "heatblade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Heavenly Partisan",
+    "model": "heavenly_partisan",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Hero Sword",
+    "model": "herosword"
+  },
+  {
+    "name": "Hidden Blade",
+    "model": "hidden_blade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Highsaber",
+    "model": "highsaber",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Holy Moonlight Sword",
+    "model": "holymoonlightsword"
+  },
+  {
+    "name": "Holy Spear",
+    "model": "holy_spear",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Hornet's Needle",
+    "model": "hornetsneedle"
+  },
+  {
+    "name": "Ice Whisper",
+    "model": "icewhisper"
+  },
+  {
+    "name": "Icekatana",
+    "model": "icekatana",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Icon of the Source Dragon of Motion",
+    "model": "icon_of_the_source_dragon_of_motion",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Idol Keytar",
+    "model": "idol_keytar",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Iron Battle Axe",
+    "model": "iron_battle_axe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Iron Broadsword",
+    "model": "iron_broadsword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Iron Dagger",
+    "model": "iron_dagger",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Iron Greataxe",
+    "model": "iron_greataxe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Iron Halberd",
+    "model": "iron_halberd",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Iron Hay Sickle",
+    "model": "iron_hay_sickle",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Iron Polearm",
+    "model": "iron_polearm",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Iron Sai",
+    "model": "iron_sai",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Jade Halberd",
+    "model": "jadehalberd"
+  },
+  {
+    "name": "Jade Tempest",
+    "model": "jade_tempest",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Joyeuse",
+    "model": "joyeuse",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Kalightosaber",
+    "model": "kalightosaber",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Kamish Wrath",
+    "model": "kamish_wrath",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Kamish Wrath Offhand",
+    "model": "kamish_wrath_offhand",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Kamish Wrath2",
+    "model": "kamish_wrath2",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Kamish Wrath2 Offhand",
+    "model": "kamish_wrath2_offhand",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Katana",
+    "model": "katana"
+  },
+  {
+    "name": "Knight Killer",
+    "model": "knight_killer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Knight Killer Offhand",
+    "model": "knight_killer_offhand",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Leek",
+    "model": "leek",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Legendary Sword",
+    "model": "legendarysword"
+  },
+  {
+    "name": "Lightsaber",
+    "model": "lightsaber",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Longsword",
+    "model": "longsword"
+  },
+  {
+    "name": "Loving Spirit",
+    "model": "loving_spirit",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Lycanbane",
+    "model": "lycanbane",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Magiscythe",
+    "model": "magiscythe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Magnus' Sword",
+    "model": "magnus_sword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Malenia",
+    "model": "malenia",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Masamune",
+    "model": "masamune"
+  },
+  {
+    "name": "Mauler",
+    "model": "mauler",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Mechanical Breaker Sword",
+    "model": "mechanical_breaker_sword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Mjolnir",
+    "model": "mjolnir"
+  },
+  {
+    "name": "Molten Blade",
+    "model": "moltenblade"
+  },
+  {
+    "name": "Molten Sword",
+    "model": "moltensword"
+  },
+  {
+    "name": "Moonlight",
+    "model": "moonlight",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Moonlight Refractor",
+    "model": "moonlight_refractor",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Muramasa",
+    "model": "muramasa"
+  },
+  {
+    "name": "Murasama",
+    "model": "murasama",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Murasama Offhand",
+    "model": "murasama_offhand",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Murasama Sheathe",
+    "model": "murasama_sheathe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Mystical Spellblade",
+    "model": "mysticalspellblade"
+  },
+  {
+    "name": "Mythic Blade",
+    "model": "mythicblade"
+  },
+  {
+    "name": "Nameless Blade",
+    "model": "nameless_blade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Nature Sword",
+    "model": "nature_sword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Necromancer Blade",
+    "model": "necromancer_blade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Ninja Blade",
+    "model": "ninja_blade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Nocturne",
+    "model": "nocturne",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Noragami",
+    "model": "noragami",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Obsidian Claymore",
+    "model": "obsidian_claymore",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Oculus",
+    "model": "oculus",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Opaline Lance",
+    "model": "opaline_lance",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Orc Slayer",
+    "model": "orc_slayer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Order of the Stone Gauntlet",
+    "model": "order_of_the_stone_gauntlet",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Orphan Obliterator",
+    "model": "orphan_obliterator",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Panchaku",
+    "model": "panchaku",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Parasite",
+    "model": "parasite",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Partisan",
+    "model": "partisan"
+  },
+  {
+    "name": "Persian Persuader",
+    "model": "persian_persuader",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Phantomguard Greatsword",
+    "model": "phantomguard_greatsword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Phantomguard Partisan",
+    "model": "phantomguard_partisan",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Pharaoh's Treasure",
+    "model": "pharaohs_treasure"
+  },
+  {
+    "name": "Phoenix Grace",
+    "model": "pheonixgrace"
+  },
+  {
+    "name": "Piercer",
+    "model": "piercer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Powerfuse Hammer",
+    "model": "powerfusehammer"
+  },
+  {
+    "name": "Powerfuse Sword",
+    "model": "powerfusesword"
+  },
+  {
+    "name": "Prismarine Gauntlet",
+    "model": "prismarine_gauntlet",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Quartersaber",
+    "model": "quartersaber",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Ravenous Blade",
+    "model": "ravenous_blade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Razor Blade",
+    "model": "razor_blade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Red Gauntlet",
+    "model": "red_gauntlet",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Red Queen",
+    "model": "red_queen",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Redstone Riot Sword",
+    "model": "redstone_riot_sword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Requiem of Hell",
+    "model": "requiem_of_hell"
+  },
+  {
+    "name": "Reveal Blade",
+    "model": "reveal_blade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Revenants Darkscepter",
+    "model": "revenants_darkscepter",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Revenants Gravecleaver",
+    "model": "revenants_gravecleaver",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Revenants Gravescepter",
+    "model": "revenants_gravescepter",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Ribbon Cleaver",
+    "model": "ribboncleaver"
+  },
+  {
+    "name": "Righteous Relic",
+    "model": "righteous_relic"
+  },
+  {
+    "name": "Rivers of Blood",
+    "model": "riversofblood"
+  },
+  {
+    "name": "Robot Dancer's Sword",
+    "model": "robot_dancer_s_sword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Robot Sword",
+    "model": "robot_sword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Royal Chakram",
+    "model": "royalchakram"
+  },
+  {
+    "name": "Royal Icicle",
+    "model": "royal_icicle",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Royal Rapier",
+    "model": "royalrapier"
+  },
+  {
+    "name": "Runic Piercer",
+    "model": "runic_piercer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Saberlight",
+    "model": "saberlight",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Sabre",
+    "model": "sabre"
+  },
+  {
+    "name": "Sacrificial Cleaver",
+    "model": "sacrificial_cleaver",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Sakura Sword",
+    "model": "sakura_sword"
+  },
+  {
+    "name": "Scarlet Edge",
+    "model": "scarlet_edge",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Scarlet Piercer",
+    "model": "scarlet_piercer",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Scarlet Twins",
+    "model": "scarlet_twins",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Scissor Blade",
+    "model": "scissorblade"
+  },
+  {
+    "name": "Sculk Cleaver",
+    "model": "sculkcleaver"
+  },
+  {
+    "name": "Sculk Scythe",
+    "model": "sculkscythe"
+  },
+  {
+    "name": "Sculk Sword",
+    "model": "sculksword"
+  },
+  {
+    "name": "Sentinel's Will",
+    "model": "sentinels_will"
+  },
+  {
+    "name": "Shark Sword",
+    "model": "shark_sword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Shieldbreaker Sword",
+    "model": "shieldbreaker_sword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Shishkebab",
+    "model": "shishkebab",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Silverine Blade",
+    "model": "silverine_blade"
+  },
+  {
+    "name": "Skeleton Axe",
+    "model": "skeleton_axe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Skysaber",
+    "model": "skysaber",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Slumbering Lichblade",
+    "model": "slumbering_lichblade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Small Sword",
+    "model": "small_rapier",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Solstice",
+    "model": "solstice",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Soul Claws",
+    "model": "soulclaws"
+  },
+  {
+    "name": "Soul Collector",
+    "model": "soul_collector"
+  },
+  {
+    "name": "Soul Devourer",
+    "model": "soul_devourer"
+  },
+  {
+    "name": "Soul Edge",
+    "model": "souledge"
+  },
+  {
+    "name": "Soul Harvester",
+    "model": "soulharvester"
+  },
+  {
+    "name": "Soul Render",
+    "model": "soulrender"
+  },
+  {
+    "name": "Soul Stealer",
+    "model": "soulstealer"
+  },
+  {
+    "name": "Sparkler",
+    "model": "sparkler",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Spider Sword",
+    "model": "spider_sword",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Star's Edge",
+    "model": "stars_edge"
+  },
+  {
+    "name": "Steel Sword",
+    "model": "steelsword"
+  },
+  {
+    "name": "Stop Sign",
+    "model": "stop_sign"
+  },
+  {
+    "name": "Storm's Edge",
+    "model": "storms_edge"
+  },
+  {
+    "name": "Stormbringer",
+    "model": "stormbringer"
+  },
+  {
+    "name": "Sunbreak",
+    "model": "sunbreak"
+  },
+  {
+    "name": "Sunfire",
+    "model": "sunfire",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Sword of Infinity",
+    "model": "sword_of_infinity",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Sword The Jake",
+    "model": "sword_the_jake",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Sword1",
+    "model": "sword1",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Swordmachine",
+    "model": "swordmachine",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Talonbrand",
+    "model": "talonbrand",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Tempest",
+    "model": "tempest",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Tengen's Blade",
+    "model": "tengensblade"
+  },
+  {
+    "name": "Terrablade",
+    "model": "terrablade"
+  },
+  {
+    "name": "The Red Rascal",
+    "model": "the_red_rascal",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Thorned Blade",
+    "model": "thorned_blade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Thousand Demon Daggers",
+    "model": "thousanddemondaggers"
+  },
+  {
+    "name": "Thunderbrand",
+    "model": "thunderbrand"
+  },
+  {
+    "name": "Thunderbringer",
+    "model": "thunderbringer"
+  },
+  {
+    "name": "Toxic Longsword",
+    "model": "toxic_longsword"
+  },
+  {
+    "name": "Treacherous Axe",
+    "model": "treacherous_axe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Treacherous Cleaver",
+    "model": "treacherous_cleaver",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Tree",
+    "model": "tree",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Treeblade",
+    "model": "treeblade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Uchigatana",
+    "model": "uchigatana",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Vaelith",
+    "model": "vaelith",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Valentine",
+    "model": "valentine",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Valhakyra",
+    "model": "valhakyra",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Vampiric Needle",
+    "model": "vampiricneedle"
+  },
+  {
+    "name": "Vengeance Blade",
+    "model": "vengeance_blade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Venom Fang New",
+    "model": "venom_fang_new",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Venom Fang New Offhand",
+    "model": "venom_fang_new_offhand",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Vesper",
+    "model": "vesper",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Vindicator",
+    "model": "vindicator",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Vine",
+    "model": "vine",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Viridian Greataxe",
+    "model": "viridian_greataxe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Void Blade",
+    "model": "void_blade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Void Oculus",
+    "model": "void_oculus",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Waking Lichblade",
+    "model": "waking_lichblade",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Wakizashi",
+    "model": "wakizashi"
+  },
+  {
+    "name": "Watcher Claymore",
+    "model": "watcher_claymore"
+  },
+  {
+    "name": "Watching Warglaive",
+    "model": "watching_warglaive"
+  },
+  {
+    "name": "Waxweaver",
+    "model": "waxweaver"
+  },
+  {
+    "name": "Whisperwind",
+    "model": "whisperwind"
+  },
+  {
+    "name": "Wickpiercer",
+    "model": "wickpiercer"
+  },
+  {
+    "name": "Windreaper",
+    "model": "windreaper",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Winter Fang",
+    "model": "winter_fang",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Winterthorn",
+    "model": "winterthorn",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Yamato",
+    "model": "yamato",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Yamato Offhand",
+    "model": "yamato_offhand",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Yamato Sheathe",
+    "model": "yamato_sheathe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Yoru",
+    "model": "yoru"
+  },
+  {
+    "name": "Zenith",
+    "model": "zenith"
+  }
+]

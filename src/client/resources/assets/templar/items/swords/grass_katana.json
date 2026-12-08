@@ -1,0 +1,30 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "templar:item/sword/netherite_sword/grass_katana"
+      },
+      {
+        "type": "minecraft:select",
+        "property": "minecraft:display_context",
+        "cases": [
+          {
+            "when": [
+              "thirdperson_lefthand",
+              "thirdperson_righthand"
+            ],
+            "model": {
+              "type": "minecraft:model",
+              "model": "templar:item/sword/netherite_sword/grass_katana_handheld"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:empty"
+        }
+      }
+    ]
+  }
+}

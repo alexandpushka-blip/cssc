@@ -1,0 +1,396 @@
+{
+  "format_version": "1.21.11",
+  "credit": "Consider supporting Barely Default to help keep the pack going - http://youtube.com/@MushirMickeyJoe/join",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "particle": "templar:item/sword/netherite_sword/squared/small_rapier"
+  },
+  "elements": [
+    {
+      "from": [
+        6.75,
+        1,
+        6.5
+      ],
+      "to": [
+        8.75,
+        7,
+        8.5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          6.25,
+          0,
+          7
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            16,
+            13,
+            15,
+            16
+          ],
+          "texture": "#particle"
+        },
+        "east": {
+          "uv": [
+            14,
+            13,
+            15,
+            16
+          ],
+          "texture": "#particle"
+        },
+        "south": {
+          "uv": [
+            16,
+            13,
+            15,
+            16
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            14,
+            13,
+            15,
+            16
+          ],
+          "texture": "#particle"
+        }
+      }
+    },
+    {
+      "from": [
+        7.75,
+        7,
+        6.5
+      ],
+      "to": [
+        7.75,
+        30,
+        9.5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          6.25,
+          0,
+          7
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            14,
+            0,
+            12.5,
+            11.5
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            12.5,
+            0,
+            14,
+            11.5
+          ],
+          "texture": "#particle"
+        }
+      }
+    },
+    {
+      "from": [
+        5.75,
+        1,
+        4
+      ],
+      "to": [
+        9.75,
+        7,
+        10
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          6.75,
+          0,
+          7
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            13,
+            5,
+            16
+          ],
+          "texture": "#particle"
+        },
+        "east": {
+          "uv": [
+            0,
+            13,
+            3,
+            16
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            3,
+            13,
+            0,
+            16
+          ],
+          "texture": "#particle"
+        },
+        "up": {
+          "uv": [
+            2,
+            13,
+            0,
+            10
+          ],
+          "texture": "#particle"
+        },
+        "down": {
+          "uv": [
+            4,
+            10,
+            2,
+            13
+          ],
+          "texture": "#particle"
+        }
+      }
+    },
+    {
+      "from": [
+        3.75,
+        3,
+        10
+      ],
+      "to": [
+        -0.25,
+        -3,
+        4
+      ],
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -180,
+        "origin": [
+          4.75,
+          2,
+          1
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            3,
+            13,
+            0,
+            16
+          ],
+          "texture": "#particle"
+        },
+        "south": {
+          "uv": [
+            5,
+            13,
+            3,
+            16
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            0,
+            13,
+            3,
+            16
+          ],
+          "texture": "#particle"
+        },
+        "up": {
+          "uv": [
+            2,
+            10,
+            0,
+            13
+          ],
+          "texture": "#particle"
+        },
+        "down": {
+          "uv": [
+            4,
+            13,
+            2,
+            10
+          ],
+          "texture": "#particle"
+        }
+      }
+    }
+  ],
+  "gui_light": "front",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -2,
+        -3,
+        2
+      ],
+      "translation": [
+        -0.25,
+        1.75,
+        2.5
+      ],
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -2,
+        -3,
+        2
+      ],
+      "translation": [
+        -0.25,
+        1.75,
+        2.5
+      ],
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        21,
+        -19,
+        7
+      ],
+      "translation": [
+        4.38,
+        0.7,
+        -0.12
+      ],
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        21,
+        -19,
+        7
+      ],
+      "translation": [
+        4.38,
+        0.7,
+        -0.12
+      ],
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    "ground": {
+      "rotation": [
+        45,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        1.25,
+        -1.25
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "gui": {
+      "rotation": [
+        62,
+        37,
+        -50
+      ],
+      "translation": [
+        -2.5,
+        -3.35,
+        2
+      ],
+      "scale": [
+        0.74,
+        0.74,
+        0.74
+      ]
+    },
+    "head": {
+      "rotation": [
+        -90,
+        26,
+        90
+      ],
+      "translation": [
+        9.75,
+        4.5,
+        0
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -90,
+        -135,
+        -93
+      ],
+      "translation": [
+        4.25,
+        -4.25,
+        -1.5
+      ]
+    },
+    "on_shelf": {
+      "rotation": [
+        -180,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        18.25,
+        7
+      ],
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    }
+  }
+}

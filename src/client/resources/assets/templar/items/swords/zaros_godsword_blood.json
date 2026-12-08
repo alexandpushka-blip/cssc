@@ -1,0 +1,15 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "templar:item/sword/netherite_sword/zaros_godsword_blood"
+      },
+      {
+        "type": "minecraft:model",
+        "model": "templar:item/sword/netherite_sword/zaros_godsword_aura_blood"
+      }
+    ]
+  }
+}

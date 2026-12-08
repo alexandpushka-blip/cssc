@@ -1,0 +1,30 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "templar:item/sword/netherite_sword/blade_of_chaos"
+      },
+      {
+        "type": "minecraft:select",
+        "property": "minecraft:display_context",
+        "cases": [
+          {
+            "when": [
+              "thirdperson_lefthand",
+              "thirdperson_righthand"
+            ],
+            "model": {
+              "type": "minecraft:model",
+              "model": "templar:item/sword/netherite_sword/blade_of_chaos_chains"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:empty"
+        }
+      }
+    ]
+  }
+}

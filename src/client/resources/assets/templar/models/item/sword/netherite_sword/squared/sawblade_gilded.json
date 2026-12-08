@@ -1,0 +1,430 @@
+{
+  "format_version": "1.21.6",
+  "credit": "Consider supporting Barely Default to help keep the pack going - http://youtube.com/@MushirMickeyJoe/join",
+  "parent": "templar:item/sword/netherite_sword/squared/sawblade",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "particle": "templar:item/sword/netherite_sword/squared/sawblade"
+  },
+  "elements": [
+    {
+      "from": [
+        7,
+        -4,
+        7
+      ],
+      "to": [
+        9,
+        3,
+        9
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7,
+          -4,
+          7
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            11,
+            2,
+            14.5
+          ],
+          "texture": "#particle"
+        },
+        "east": {
+          "uv": [
+            0,
+            11,
+            1,
+            14.5
+          ],
+          "texture": "#particle"
+        },
+        "south": {
+          "uv": [
+            1,
+            11,
+            2,
+            14.5
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            0,
+            11,
+            1,
+            14.5
+          ],
+          "texture": "#particle"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        -7,
+        6.5
+      ],
+      "to": [
+        9.5,
+        -4,
+        9.5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7.5,
+          -4,
+          6.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            13,
+            6.5,
+            14.5
+          ],
+          "texture": "#particle"
+        },
+        "east": {
+          "uv": [
+            6.5,
+            13,
+            8,
+            14.5
+          ],
+          "texture": "#particle"
+        },
+        "south": {
+          "uv": [
+            5,
+            13,
+            6.5,
+            14.5
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            6.5,
+            13,
+            8,
+            14.5
+          ],
+          "texture": "#particle"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            13,
+            5,
+            11.5
+          ],
+          "texture": "#particle"
+        },
+        "down": {
+          "uv": [
+            8,
+            11.5,
+            6.5,
+            13
+          ],
+          "texture": "#particle"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        2,
+        5
+      ],
+      "to": [
+        9.5,
+        5,
+        8
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "x",
+        "origin": [
+          8,
+          2,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            14.5,
+            5.5,
+            16
+          ],
+          "rotation": 180,
+          "texture": "#particle"
+        },
+        "east": {
+          "uv": [
+            8.5,
+            14.5,
+            10,
+            16
+          ],
+          "rotation": 180,
+          "texture": "#particle"
+        },
+        "south": {
+          "uv": [
+            8.5,
+            16,
+            7,
+            14.5
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            8.5,
+            16,
+            10,
+            14.5
+          ],
+          "texture": "#particle"
+        },
+        "up": {
+          "uv": [
+            5.5,
+            14.5,
+            7,
+            16
+          ],
+          "rotation": 180,
+          "texture": "#particle"
+        },
+        "down": {
+          "uv": [
+            7,
+            14.5,
+            8.5,
+            16
+          ],
+          "texture": "#particle"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        4,
+        8
+      ],
+      "to": [
+        9,
+        7,
+        9
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "x",
+        "origin": [
+          8,
+          2,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            13,
+            9,
+            14.5
+          ],
+          "texture": "#particle"
+        },
+        "south": {
+          "uv": [
+            9,
+            13,
+            8,
+            14.5
+          ],
+          "texture": "#particle"
+        },
+        "up": {
+          "uv": [
+            9,
+            13.5,
+            8,
+            13
+          ],
+          "texture": "#particle"
+        },
+        "down": {
+          "uv": [
+            9,
+            14,
+            8,
+            14.5
+          ],
+          "texture": "#particle"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        4,
+        7
+      ],
+      "to": [
+        9,
+        7,
+        8
+      ],
+      "rotation": {
+        "angle": -45,
+        "axis": "x",
+        "origin": [
+          8,
+          2,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            9,
+            13,
+            8,
+            14.5
+          ],
+          "texture": "#particle"
+        },
+        "south": {
+          "uv": [
+            8,
+            13,
+            9,
+            14.5
+          ],
+          "texture": "#particle"
+        },
+        "up": {
+          "uv": [
+            8,
+            13,
+            9,
+            13.5
+          ],
+          "texture": "#particle"
+        },
+        "down": {
+          "uv": [
+            8,
+            14.5,
+            9,
+            14
+          ],
+          "texture": "#particle"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        1,
+        3
+      ],
+      "to": [
+        9,
+        7,
+        9
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "x",
+        "origin": [
+          8,
+          2,
+          8
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            13,
+            13,
+            10,
+            16
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            10,
+            13,
+            13,
+            16
+          ],
+          "texture": "#particle"
+        }
+      }
+    },
+    {
+      "from": [
+        7.25,
+        7.75,
+        7.5
+      ],
+      "to": [
+        8.5,
+        18.75,
+        8.5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7,
+          -4.25,
+          7
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            12.5,
+            7.5,
+            13,
+            13
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            12.5,
+            7.5,
+            13,
+            13
+          ],
+          "texture": "#particle"
+        }
+      }
+    }
+  ]
+}

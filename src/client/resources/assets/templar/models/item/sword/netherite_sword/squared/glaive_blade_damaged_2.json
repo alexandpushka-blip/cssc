@@ -1,0 +1,51 @@
+{
+  "format_version": "1.21.6",
+  "credit": "Consider supporting Barely Default to help keep the pack going - http://youtube.com/@MushirMickeyJoe/join",
+  "parent": "templar:item/sword/netherite_sword/squared/glaive",
+  "textures": {
+    "particle": "templar:item/sword/netherite_sword/squared/glaive"
+  },
+  "elements": [
+    {
+      "from": [
+        8,
+        14,
+        3
+      ],
+      "to": [
+        8,
+        32,
+        11
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7,
+          0,
+          7
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            12,
+            16,
+            16,
+            7
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            16,
+            16,
+            12,
+            7
+          ],
+          "texture": "#particle"
+        }
+      }
+    }
+  ]
+}

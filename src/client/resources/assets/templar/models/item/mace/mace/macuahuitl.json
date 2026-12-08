@@ -1,0 +1,163 @@
+{
+  "format_version": "1.21.11",
+  "credit": "Consider supporting Barely Default to help keep the pack going - http://youtube.com/@MushirMickeyJoe/join",
+  "parent": "minecraft:builtin/generated",
+  "textures": {
+    "layer0": "templar:item/mace/mace/macuahuitl"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        48
+      ],
+      "translation": [
+        0,
+        4.25,
+        2.25
+      ],
+      "scale": [
+        1.7,
+        1.7,
+        0.85
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -48
+      ],
+      "translation": [
+        0,
+        4.25,
+        2.25
+      ],
+      "scale": [
+        1.7,
+        1.7,
+        0.85
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        10,
+        -90,
+        25
+      ],
+      "translation": [
+        3.38,
+        3.2,
+        0.63
+      ],
+      "scale": [
+        1.36,
+        1.36,
+        0.68
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        10,
+        90,
+        -25
+      ],
+      "translation": [
+        3.38,
+        3.2,
+        0.63
+      ],
+      "scale": [
+        1.36,
+        1.36,
+        0.68
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -180,
+        0,
+        -90
+      ],
+      "translation": [
+        0.75,
+        3,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    "gui": {
+      "rotation": [
+        0,
+        -25.5,
+        -3
+      ],
+      "translation": [
+        -0.25,
+        -0.3,
+        0
+      ],
+      "scale": [
+        1.34,
+        1.34,
+        0.67
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        180,
+        -30
+      ],
+      "translation": [
+        6.75,
+        6,
+        0
+      ],
+      "scale": [
+        2,
+        2,
+        1
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        -180,
+        0
+      ],
+      "translation": [
+        0.25,
+        -0.25,
+        -0.5
+      ],
+      "scale": [
+        1.8,
+        1.8,
+        1
+      ]
+    },
+    "on_shelf": {
+      "rotation": [
+        0,
+        90,
+        47
+      ],
+      "translation": [
+        0,
+        0,
+        10.75
+      ],
+      "scale": [
+        4,
+        4,
+        2
+      ]
+    }
+  }
+}

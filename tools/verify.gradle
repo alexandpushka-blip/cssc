@@ -1,0 +1,68 @@
+// Run with: gradlew.bat --offline -I tools/verify.gradle verifyVisualFixes
+gradle.projectsEvaluated {
+    def main = rootProject.sourceSets.main
+    def checks = rootProject.layout.buildDirectory.dir('visual-verification')
+    def compileChecks = rootProject.tasks.register('compileVisualVerification', JavaCompile) {
+        dependsOn rootProject.tasks.named('classes')
+        source rootProject.fileTree('tools/verification') { include '*.java' }
+        classpath = main.runtimeClasspath
+        destinationDirectory = checks
+        options.release = 25
+    }
+    rootProject.tasks.register('verifyVisualFixes', JavaExec) {
+        dependsOn compileChecks
+        classpath = main.runtimeClasspath + rootProject.files(checks)
+        mainClass = 'VisualFixVerification'
+    }
+    rootProject.tasks.register('verifyMusicBar', JavaExec) {
+        dependsOn compileChecks
+        classpath = main.runtimeClasspath + rootProject.files(checks)
+        mainClass = 'MusicBarVerification'
+    }
+    rootProject.tasks.register('verifyGhosts', JavaExec) {
+        dependsOn compileChecks
+        classpath = main.runtimeClasspath + rootProject.files(checks)
+        mainClass = 'GhostsVerification'
+    }
+    rootProject.tasks.register('verifyCombatFeedback', JavaExec) {
+        dependsOn compileChecks
+        classpath = main.runtimeClasspath + rootProject.files(checks)
+        mainClass = 'CombatFeedbackVerification'
+    }
+    rootProject.tasks.register('verifyTriggerBot', JavaExec) {
+        dependsOn compileChecks
+        classpath = main.runtimeClasspath + rootProject.files(checks)
+        mainClass = 'TriggerBotVerification'
+    }
+    rootProject.tasks.register('verifyKillAura', JavaExec) {
+        dependsOn compileChecks
+        classpath = main.runtimeClasspath + rootProject.files(checks)
+        mainClass = 'KillAuraVerification'
+    }
+     rootProject.tasks.register('verifyDroidRotation', JavaExec) {
+         dependsOn compileChecks
+         classpath = main.runtimeClasspath + rootProject.files(checks)
+         mainClass = 'DroidRotationVerification'
+     }
+    rootProject.tasks.register('verifyTriggerRaycast', JavaExec) {
+        dependsOn compileChecks
+        classpath = main.runtimeClasspath + rootProject.files(checks)
+        mainClass = 'TriggerRaycastVerification'
+    }
+    rootProject.tasks.register('verifyTriggerPacketOrder', JavaExec) {
+        dependsOn compileChecks
+        classpath = main.runtimeClasspath + rootProject.files(checks)
+        mainClass = 'TriggerPacketOrderVerification'
+    }
+    rootProject.tasks.register('verifyWinter', JavaExec) {
+        dependsOn compileChecks
+        classpath = main.runtimeClasspath + rootProject.files(checks)
+        mainClass = 'WinterVerification'
+    }
+    rootProject.tasks.register('verifyWinterGpu', JavaExec) {
+        dependsOn compileChecks
+        classpath = main.runtimeClasspath + rootProject.files(checks) + rootProject.fileTree('launcher/mods') { include 'sodium-fabric-*.jar' }
+        mainClass = 'WinterGpuVerification'
+        jvmArgs '--enable-native-access=ALL-UNNAMED', '-DFabricMcEmu=net.minecraft.client.main.Main'
+    }
+}

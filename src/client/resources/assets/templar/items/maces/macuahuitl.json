@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:empty"
+      },
+      {
+        "type": "minecraft:model",
+        "model": "templar:item/mace/mace/macuahuitl"
+      }
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "format_version": "1.21.11",
+  "credit": "Consider supporting Barely Default to help keep the pack going - http://youtube.com/@MushirMickeyJoe/join",
+  "parent": "templar:item/mace/mace/squared/mace",
+  "textures": {
+    "particle": "templar:item/mace/mace/squared/mace_wind"
+  },
+  "elements": [
+    {
+      "from": [
+        3.5,
+        18.5,
+        3.5
+      ],
+      "to": [
+        12.5,
+        27.5,
+        12.5
+      ],
+      "light_emission": 8,
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          23,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            7,
+            16,
+            16
+          ],
+          "texture": "#particle"
+        },
+        "east": {
+          "uv": [
+            0,
+            7,
+            9,
+            16
+          ],
+          "texture": "#particle"
+        },
+        "south": {
+          "uv": [
+            7,
+            7,
+            16,
+            16
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            0,
+            7,
+            9,
+            16
+          ],
+          "texture": "#particle"
+        }
+      }
+    },
+    {
+      "from": [
+        12.5,
+        27.5,
+        12.5
+      ],
+      "to": [
+        3.5,
+        18.5,
+        3.5
+      ],
+      "light_emission": 8,
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 180,
+        "origin": [
+          8,
+          23,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            16,
+            7,
+            7,
+            16
+          ],
+          "texture": "#particle"
+        },
+        "east": {
+          "uv": [
+            9,
+            7,
+            0,
+            16
+          ],
+          "texture": "#particle"
+        },
+        "south": {
+          "uv": [
+            16,
+            7,
+            7,
+            16
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            9,
+            7,
+            0,
+            16
+          ],
+          "texture": "#particle"
+        }
+      }
+    }
+  ],
+  "display": {}
+}

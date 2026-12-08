@@ -1,0 +1,7 @@
+{
+  "credit": "Consider supporting Barely Default to help keep the pack going - http://youtube.com/@MushirMickeyJoe/join",
+  "parent": "templar:item/sword/netherite_sword/shadow_blade_of_deliverence",
+  "textures": {
+    "layer0": "templar:item/sword/netherite_sword/ivory_blade_of_deliverence"
+  }
+}

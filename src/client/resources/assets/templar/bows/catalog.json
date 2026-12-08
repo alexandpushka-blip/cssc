@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Arm Buster",
+    "model": "arm_buster",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Arm Buster.exe",
+    "model": "arm_buster_exe",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Arm Cannon",
+    "model": "arm_cannon",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Bass Arm Buster",
+    "model": "bass_arm_buster",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Gaster Blaster",
+    "model": "gaster_blaster",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Omega Arm Buster",
+    "model": "omega_arm_buster",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Proto Arm Buster",
+    "model": "proto_arm_buster",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Space Arm Cannon",
+    "model": "space_arm_cannon",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Steampunk Arm Cannon",
+    "model": "steampunk_arm_cannon",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Trigger Arm Buster",
+    "model": "trigger_arm_buster",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "Trooper Arm Cannon",
+    "model": "trooper_arm_cannon",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  },
+  {
+    "name": "X Arm Buster",
+    "model": "x_arm_buster",
+    "addedDate": "2026-12-04",
+    "popularity": 25
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "format_version": "1.21.6",
+  "credit": "Consider supporting Barely Default to help keep the pack going - http://youtube.com/@MushirMickeyJoe/join",
+  "parent": "templar:item/sword/netherite_sword/squared/soul_knife",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "particle": "templar:item/sword/netherite_sword/squared/soul_knife"
+  },
+  "elements": [
+    {
+      "from": [
+        8,
+        7.75,
+        7
+      ],
+      "to": [
+        8,
+        19.75,
+        21
+      ],
+      "rotation": {
+        "angle": -45,
+        "axis": "x",
+        "origin": [
+          7,
+          8.75,
+          8
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            14,
+            10,
+            7,
+            16
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            7,
+            10,
+            14,
+            16
+          ],
+          "texture": "#particle"
+        }
+      }
+    }
+  ]
+}

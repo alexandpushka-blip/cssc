@@ -1,0 +1,91 @@
+{
+  "format_version": "1.21.11",
+  "credit": "Consider supporting Barely Default to help keep the pack going - http://youtube.com/@MushirMickeyJoe/join",
+  "parent": "templar:item/sword/netherite_sword/squared/root_sword",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "particle": "templar:item/sword/netherite_sword/squared/root_sword"
+  },
+  "elements": [
+    {
+      "from": [
+        8,
+        9,
+        6
+      ],
+      "to": [
+        8,
+        28,
+        10
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          9,
+          20,
+          6.5
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            11.5,
+            0,
+            9.5,
+            9.5
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            9.5,
+            0,
+            11.5,
+            9.5
+          ],
+          "texture": "#particle"
+        }
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -5,
+        -3,
+        -2
+      ],
+      "translation": [
+        0,
+        0.5,
+        2
+      ],
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -5,
+        -3,
+        -2
+      ],
+      "translation": [
+        0,
+        0.5,
+        2
+      ],
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ]
+    }
+  }
+}

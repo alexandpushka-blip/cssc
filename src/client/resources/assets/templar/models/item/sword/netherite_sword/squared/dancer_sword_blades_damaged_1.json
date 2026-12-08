@@ -1,0 +1,96 @@
+{
+  "format_version": "1.21.6",
+  "credit": "Consider supporting Barely Default to help keep the pack going - http://youtube.com/@MushirMickeyJoe/join",
+  "parent": "templar:item/sword/netherite_sword/squared/dancer_sword",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "particle": "templar:item/sword/netherite_sword/squared/dancer_sword"
+  },
+  "elements": [
+    {
+      "from": [
+        8,
+        9,
+        5
+      ],
+      "to": [
+        8,
+        23,
+        11
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7,
+          10,
+          7
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            9,
+            0,
+            6,
+            7
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            6,
+            0,
+            9,
+            7
+          ],
+          "texture": "#particle"
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        -15,
+        5
+      ],
+      "to": [
+        8,
+        -1,
+        11
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          9,
+          -2,
+          9
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            3,
+            7,
+            6,
+            0
+          ],
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            6,
+            7,
+            3,
+            0
+          ],
+          "texture": "#particle"
+        }
+      }
+    }
+  ]
+}

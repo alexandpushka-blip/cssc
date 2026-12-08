@@ -1,0 +1,54 @@
+{
+  "format_version": "1.21.6",
+  "credit": "Consider supporting Barely Default to help keep the pack going - http://youtube.com/@MushirMickeyJoe/join",
+  "parent": "templar:item/sword/netherite_sword/squared/claidheamh_mor",
+  "textures": {
+    "particle": "templar:item/sword/netherite_sword/claidheamh_mor"
+  },
+  "elements": [
+    {
+      "from": [
+        7.75,
+        4,
+        4.5
+      ],
+      "to": [
+        8.25,
+        32,
+        11.5
+      ],
+      "light_emission": 15,
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          4,
+          8
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            0,
+            16,
+            14,
+            12.5
+          ],
+          "rotation": 270,
+          "texture": "#particle"
+        },
+        "west": {
+          "uv": [
+            14,
+            16,
+            0,
+            12.5
+          ],
+          "rotation": 90,
+          "texture": "#particle"
+        }
+      }
+    }
+  ]
+}

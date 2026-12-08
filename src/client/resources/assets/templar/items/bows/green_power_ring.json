@@ -1,0 +1,104 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:using_item",
+    "on_false": {
+      "type": "minecraft:select",
+      "property": "minecraft:display_context",
+      "cases": [
+        {
+          "when": [
+            "gui",
+            "ground",
+            "fixed"
+          ],
+          "model": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/green_power_ring"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "templar:item/bow/bow/green_power_ring_power"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "templar:item/bow/bow/green_power_ring_bow"
+              }
+            ]
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "templar:item/sword/netherite_sword/green_power_ring"
+      }
+    },
+    "on_true": {
+      "type": "minecraft:range_dispatch",
+      "property": "minecraft:use_duration",
+      "scale": 0.05,
+      "fallback": {
+        "type": "minecraft:composite",
+        "models": [
+          {
+            "type": "minecraft:model",
+            "model": "templar:item/bow/bow/green_power_ring"
+          },
+          {
+            "type": "minecraft:model",
+            "model": "templar:item/bow/bow/green_power_ring_power"
+          },
+          {
+            "type": "minecraft:model",
+            "model": "templar:item/bow/bow/green_power_ring_bow_pulling_0"
+          }
+        ]
+      },
+      "entries": [
+        {
+          "threshold": 0.65,
+          "model": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "templar:item/bow/bow/green_power_ring"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "templar:item/bow/bow/green_power_ring_power"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "templar:item/bow/bow/green_power_ring_bow_pulling_1"
+              }
+            ]
+          }
+        },
+        {
+          "threshold": 0.9,
+          "model": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "templar:item/bow/bow/green_power_ring"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "templar:item/bow/bow/green_power_ring_power"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "templar:item/bow/bow/green_power_ring_bow_pulling_2"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

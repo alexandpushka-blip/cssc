@@ -1,0 +1,258 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "cases": [
+      {
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "entries": [
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_00"
+              },
+              "threshold": 0
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_01"
+              },
+              "threshold": 0.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_02"
+              },
+              "threshold": 1.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_03"
+              },
+              "threshold": 2.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_04"
+              },
+              "threshold": 3.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_05"
+              },
+              "threshold": 4.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_06"
+              },
+              "threshold": 5.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_07"
+              },
+              "threshold": 6.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_08"
+              },
+              "threshold": 7.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_09"
+              },
+              "threshold": 8.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_10"
+              },
+              "threshold": 9.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_11"
+              },
+              "threshold": 10.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_12"
+              },
+              "threshold": 11.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_13"
+              },
+              "threshold": 12.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_14"
+              },
+              "threshold": 13.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_15"
+              },
+              "threshold": 14.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_16"
+              },
+              "threshold": 15.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_15"
+              },
+              "threshold": 16.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_14"
+              },
+              "threshold": 17.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_13"
+              },
+              "threshold": 18.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_12"
+              },
+              "threshold": 19.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_11"
+              },
+              "threshold": 20.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_10"
+              },
+              "threshold": 21.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_09"
+              },
+              "threshold": 22.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_08"
+              },
+              "threshold": 23.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_07"
+              },
+              "threshold": 24.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_06"
+              },
+              "threshold": 25.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_05"
+              },
+              "threshold": 26.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_04"
+              },
+              "threshold": 27.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_03"
+              },
+              "threshold": 28.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_02"
+              },
+              "threshold": 29.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_01"
+              },
+              "threshold": 30.5
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_00"
+              },
+              "threshold": 31.5
+            }
+          ],
+          "property": "minecraft:time",
+          "scale": 32,
+          "source": "daytime",
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_00"
+          }
+        },
+        "when": "overworld"
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "templar:item/sword/netherite_sword/moon_dagger/moon_dagger_00"
+    },
+    "property": "minecraft:context_dimension"
+  }
+}

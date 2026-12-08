@@ -1,0 +1,16 @@
+SVG icon sources supplied for the Templar interface:
+
+- noun_Human_6938077.svg — Oh Rian, The Noun Project
+- noun_Eye_8112407.svg — Good Wife, The Noun Project
+- noun_Eye_8430837.svg — Ashok, The Noun Project
+- noun_run_1651221.svg — Adrien Coquet, The Noun Project
+- noun_Sword_5248392.svg — Zach Bogart, The Noun Project
+
+source-youtube.svg, source-spotify.svg, source-firefoxbrowser.svg,
+source-brave.svg, source-opera.svg — Simple Icons (CC0),
+https://github.com/simple-icons/simple-icons/tree/develop/icons
+
+source-microsoftedge.svg — Simple Icons 11.15.0 (CC0),
+https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/microsoftedge.svg
+
+source-yandexmusic.svg, source-yandex.svg and source-music.svg — geometric interface pictograms.
